@@ -1,0 +1,21 @@
+Sample, all three arms: 453 participants, control 235, treated 218, blank treatment 0
+Table 1, time on task 1, control: N 227, mean 26.1035, SD 13.0721
+Table 1, time on task 1, treated: N 212, mean 26.5755, SD 15.4622
+Table 1, share of marketers, control: 0.1149
+Table 1, share of marketers, treated: 0.0917
+Arms: convex 188, exact 94, linear 171
+Linear and convex arms: 359 participants
+Regression: N 346, coefficients 14
+Treatment coefficient, minutes: -10.842373 (printed -10.842)
+Robust standard error, minutes: 1.382059 (printed 1.382)
+p-value (line 160): 5.98e-14
+Time on task 1, linear and convex arms: N 347, mean 29.3703, SD 14.526601
+Working paper number, missed: treatment effect in SDs: -0.746355 (printed -0.75)
+Standard error in SDs: 0.095136 (printed 0.10)
+95% interval as the script prints it: [-0.55, -0.95]
+Plotted mean, time1, control: 28.9694 (N 180), rounded 29
+Plotted mean, time1, treated: 29.8024 (N 167), rounded 30
+Plotted mean, time2, control: 27.0428 (N 187), rounded 27
+Plotted mean, time2, treated: 16.9290 (N 169), rounded 17
+Raw difference on task 2: -10.1138 minutes, -37.40 percent of the control mean
+MAIN, decides (Science abstract, 40 percent): regression coefficient over the control mean of task 2: -40.09 percent

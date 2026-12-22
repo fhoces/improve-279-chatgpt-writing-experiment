@@ -1,0 +1,18 @@
+CR only 0 LF 787 NUL 0 tabs 2721
+finished ['0', '1']; consent ['', '1', '2']; consent_exact ['', '1', '2']; treatment ['', '0', '1']; a_first ['', '0', '1']; time1_4 ['', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']; time1_5 ['', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']; time1_6 ['', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']; time1_7 ['', '0', '1', '2', '3', '4', '5', '6', '8', '10', '14', '15']; time2_4 ['', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']; time2_5 ['', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']; time2_6 ['', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']; time2_7 ['', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10']; 
+occupation {'manager': 290, 'grant writer': 136, 'data analyst': 113, 'marketer': 99, 'consultant': 90, 'HR professional': 58}
+incentive_arm {'linear': 322, 'convex': 308, 'exact': 155, '': 1}
+ids: whitespace 0 len {64: 786} upper 0
+both consents missing: 0 blank treatment 0
+typed ids 6 present 6
+grading sheets ['Sheet1']
+  cols ['Unnamed: 0', 'essaynum', 'qcheck', 'entered_prolific_pid', 'prolific_pid'] qcheck dtype int64 0 pid blank 0
+grading_retry sheets ['Sheet1']
+  cols ['Unnamed: 0', 'essaynum', 'qcheck', 'retry', 'entered_prolific_pid', 'prolific_pid'] qcheck dtype int64 0 pid blank 1
+no mark 4 of which arm {'exact': 2, 'convex': 1, 'linear': 1}
+graders among takers 15
+final 453 {0.0: 235, 1.0: 218} treat-arm {('convex', 0.0): 97, ('convex', 1.0): 91, ('exact', 0.0): 48, ('exact', 1.0): 46, ('linear', 0.0): 90, ('linear', 1.0): 81}
+linconv 359 missing t1,t2 12 3 partly blank t2 {0: 356, 4: 2, 1: 1}
+b -10.842373 se 1.382059 p 5.98e-14 N 346 k 14 sd 14.526601 b/sd -0.746381 sdRegSample 14.505057
+means t2 {0.0: 27.0427807486631, 1.0: 16.928994082840237}
+{'both': 453, 'left_only': 0, 'right_only': 0} value diffs 0

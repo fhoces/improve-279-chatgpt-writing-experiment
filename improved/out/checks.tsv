@@ -1,0 +1,24 @@
+item	source	printed	got	rounded	result	decides
+fall in time on task 2, percent (coefficient over the control mean)	Science abstract, 'decreased by 40%', Crossref record of doi 10.1126/science.adh2586	40	40.0934	40	equal	yes
+participants	Science abstract	453	453.0000	453	equal	no
+treatment effect on time, SDs	WP Figure 1(a), page 5	-0.83	-0.7464	-0.75	differs	no, missed; band -0.80 to -0.86 (the rule written before the work)
+interval, first number	WP Figure 1(a), page 5	-0.63	-0.5540	-0.55	differs	no
+interval, second number	WP Figure 1(a), page 5	-1.03	-0.9460	-0.95	differs	no
+mean of task 2, control, minutes	WP Figure 1(c), page 5	27	27.0428	27	equal	no
+mean of task 2, treated, minutes	WP Figure 1(c), page 5	17	16.9290	17	equal	no
+drop in task 2 time, percent of control	WP page 4	37	37.3992	37	equal	no
+participants	WP abstract	444	453.0000	453	differs	no
+participants, control	WP Table 1	229	235.0000	235	differs	no
+participants, treated	WP Table 1	215	218.0000	218	differs	no
+task 1 time, N, control	WP Table 1	221	227.0000	227	differs	no
+task 1 time, mean, control	WP Table 1	26.22	26.1035	26.10	differs	no
+task 1 time, SD, control	WP Table 1	13.2	13.0721	13.07	differs	no
+task 1 time, N, treated	WP Table 1	209	212.0000	212	differs	no
+task 1 time, mean, treated	WP Table 1	26.59	26.5755	26.58	differs	no
+task 1 time, SD, treated	WP Table 1	15.43	15.4622	15.46	differs	no
+treatment effect on time, minutes	SM Table S.1, column 1, page 107	-10.842	-10.8424	-10.842	equal	no
+robust standard error, minutes	SM Table S.1, column 1, page 107	1.382	1.3821	1.382	equal	no
+observations in the regression	SM Table S.1, column 1, page 107	346	346.0000	346	equal	no
+participants	SM page 83, the counts 363 + 83 + 6 + 1	453	453.0000	453	equal	no
+participants, exact-time arm	SM note of Figure S.12, page 98	94	94.0000	94	equal	no
+mean of task 1, linear and convex arms, minutes	SM Figure S.7, page 93	29	29.3703	29	equal	no

@@ -1,0 +1,8 @@
+step	rows	dropped
+rows in the raw survey file	786	0
+line 28: finished == 0 dropped	539	247
+line 29: no consent dropped	523	16
+line 94: later surveys of the same person dropped	505	18
+line 96: six ids typed by the authors dropped	499	6
+line 145: failed the quality check dropped	457	42
+line 174: graded on an earlier day dropped	453	4

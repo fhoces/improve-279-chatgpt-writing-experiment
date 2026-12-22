@@ -1,0 +1,18 @@
+rows in the raw survey file                                            786 (dropped 0)
+CHECK finished 1 / 0                                               got 539/247, expected 539/247: ok
+CHECK consent 2 / consent_exact 2                                  got 16/3, expected 16/3: ok
+line 28: finished == 0 dropped                                         539 (dropped 247)
+line 29: no consent dropped                                            523 (dropped 16)
+line 94: later surveys of the same person dropped                      505 (dropped 18)
+line 96: six ids typed by the authors dropped                          499 (dropped 6)
+CHECK grading.xlsx marks 1/0/2                                     got 614/56/18, expected 614/56/18: ok
+  distinct ids in grading.xlsx : 670 
+CHECK grading_retry.xlsx marks 1/3/2/0                             got 306/42/17/11, expected 306/42/17/11: ok
+  distinct ids in grading_retry.xlsx : 169 
+  ids in both files: 2 ; marks agree: TRUE 
+  survey rows with no quality mark (kept): 4 
+line 145: failed the quality check dropped                             457 (dropped 42)
+CHECK rows in grading_long_complete.csv                            got 4092, expected 4092: ok
+  grading dates not read: 0 ; survey dates not read: 0 
+line 174: graded on an earlier day dropped                             453 (dropped 4)
+final sample by treatment (blank last): 235 218 0 

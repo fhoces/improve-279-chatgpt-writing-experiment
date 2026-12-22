@@ -1,0 +1,24 @@
+Science supplement, Figure S.15, page 101
+ticks 5 largest tick error 4e-05
+black point at x 142.16: -0.6914 bar -0.8859 to -0.4968
+black point at x 153.53: -0.6445 
+black point at x 209.41: -1.5764 
+black point at x 209.41: -1.7287 
+black point at x 255.83: 0.4824 bar 0.2715 to 0.6936
+black point at x 267.19: 0.5092 
+black point at x 369.49: 0.4661 bar 0.2990 to 0.6335
+black point at x 380.86: 0.4732 
+black point at x 483.16: 0.1698 bar -0.0211 to 0.3608
+black point at x 494.51: 0.1764 
+Working paper online appendix, Figure A.1, page 2
+ticks 5 largest tick error 0.0
+black point at x 142.16: -0.6816 bar -0.8777 to -0.4855
+black point at x 153.53: -0.6336 
+black point at x 209.41: -1.5663 
+black point at x 209.41: -1.7181 
+black point at x 255.83: 0.4896 bar 0.2685 to 0.7111
+black point at x 267.19: 0.5078 
+black point at x 369.49: 0.4547 bar 0.2856 to 0.6239
+black point at x 380.86: 0.4620 
+black point at x 483.16: 0.1659 bar -0.0250 to 0.3570
+black point at x 494.51: 0.1727 
